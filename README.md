@@ -45,4 +45,4 @@ Before running the application, ensure the following are installed:
 3. MySQL Server
 4. MySQL Connector/J (JDBC driver)
 
-# source :- "https://github.com/niteshjatav830257-ui/Student-Management-Servlet.git"
+# source :- "https://github.com/1500-nts/Student-Management-Servlet.git"
